@@ -1,0 +1,4 @@
+superbase_env/
+main.py
+__pycache__/
+migrations/

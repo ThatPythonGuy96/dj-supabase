@@ -1,0 +1,1 @@
+Integrate Django with Supabase for media storage and database.
